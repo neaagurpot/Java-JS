@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Schedule & To-Do</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Schedule & To-Do</h1>
+    <div class="grid">
+      <section>
+        <h2>Tasks</h2>
+        <form id="task-form">
+          <input type="text" id="task-title" placeholder="Task title" required />
+          <input type="datetime-local" id="task-due" />
+          <input type="text" id="task-desc" placeholder="Description" />
+          <button>Add Task</button>
+        </form>
+        <div class="filters">
+          <button data-filter="all" class="active">All</button>
+          <button data-filter="active">Active</button>
+          <button data-filter="completed">Completed</button>
+        </div>
+        <ul id="tasks"></ul>
+      </section>
+
+      <section>
+        <h2>Events</h2>
+        <form id="event-form">
+          <input type="text" id="event-title" placeholder="Event title" required />
+          <input type="datetime-local" id="event-start" required />
+          <input type="datetime-local" id="event-end" required />
+          <input type="text" id="event-location" placeholder="Location" />
+          <input type="text" id="event-desc" placeholder="Description" />
+          <button>Add Event</button>
+        </form>
+        <ul id="events"></ul>
+      </section>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
